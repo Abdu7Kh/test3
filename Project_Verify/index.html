@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Verification Center</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f8f8;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+        }
+        .logo {
+            width: 140px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 30px;
+        }
+        .google-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #fff;
+            border: 1px solid #dadce0;
+            border-radius: 4px;
+            padding: 12px;
+            cursor: pointer;
+            transition: background 0.2s;
+            width: 100%;
+            text-decoration: none;
+            color: #3c4043;
+            font-weight: 500;
+            font-family: 'Google Sans', arial, sans-serif;
+        }
+        .google-btn:hover {
+            background-color: #f7f8f8;
+            border-color: #d2e3fc;
+        }
+        .google-icon {
+            width: 18px;
+            height: 18px;
+            margin-right: 10px;
+        }
+        .footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- شعار تيك توك (رابط مباشر للصورة من سيرفراتهم لزيادة المصداقية) -->
+        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a9/TikTok_logo.svg/2560px-TikTok_logo.svg.png" alt="TikTok Logo" class="logo">
+        
+        <h1>Get Verified Badge</h1>
+        <p>To ensure the authenticity of your account and receive the blue badge, please verify your identity using your linked Google Account.</p>
+        
+        <!-- هذا الزر سينقلنا للمرحلة التالية (صفحة الدخول المزورة) -->
+        <a href="login.html" class="google-btn">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="Google" class="google-icon">
+            Continue with Google
+        </a>
+
+        <div class="footer">
+            &copy; 2024 TikTok Inc. All rights reserved.
+        </div>
+    </div>
+
+</body>
+</html>
